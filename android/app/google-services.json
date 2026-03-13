@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "499536473269",
+    "project_id": "fixli-84103",
+    "storage_bucket": "fixli-84103.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:499536473269:android:c9d69d56f4e70aab96a2fc",
+        "android_client_info": {
+          "package_name": "com.example.fixli_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAWJl5Oh3oWNCQatB1Soe9XQf-sKq67zH4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:499536473269:android:cb36c04f028eb58896a2fc",
+        "android_client_info": {
+          "package_name": "se.fixli.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAWJl5Oh3oWNCQatB1Soe9XQf-sKq67zH4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
